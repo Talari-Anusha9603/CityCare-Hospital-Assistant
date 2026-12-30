@@ -1,0 +1,1533 @@
+{
+  "metadata": {
+    "dataset_name": "CityCare Front-Desk Knowledge Base",
+    "version": "1.1",
+    "last_updated": "2026-12-29",
+    "fictional": true,
+    "disclaimer": "This dataset is entirely fictional and for educational and software-development purposes only. It is not medical advice and must not be used for real patient care. Medical preparation information requires clinical verification.",
+    "chatbot_scope": {
+      "can_answer": [
+        "Administrative FAQs",
+        "Department and doctor information",
+        "Laboratory preparation from this dataset",
+        "General hospital information"
+      ],
+      "must_not": [
+        "Diagnose conditions",
+        "Prescribe or change medicines",
+        "Interpret test results"
+      ],
+      "fallback_response": "I do not have that information. Please contact reception at +91-00000-10001.",
+      "emergency_response": "This may need urgent care. Contact your local emergency services or go to the nearest hospital now. (Fictional demo emergency desk: +91-00000-20001)"
+    }
+  },
+  "hospital_information": {
+    "name": "CityCare Multispeciality Hospital",
+    "hospital_id": "CCMH-001",
+    "type": "Fictional multispeciality hospital",
+    "address": {
+      "line1": "12, 4th Cross, Lotus Avenue",
+      "area": "Nandana Vihar Layout (fictional)",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "postal_code": "560000",
+      "country": "India",
+      "landmark": "Opposite Nandana Lake Park (fictional)"
+    },
+    "contact_numbers": {
+      "reception": "+91-00000-10001",
+      "appointments": "+91-00000-10002",
+      "laboratory": "+91-00000-10003",
+      "insurance": "+91-00000-10004",
+      "pharmacy": "+91-00000-10005",
+      "billing": "+91-00000-10006",
+      "medical_records": "+91-00000-10007"
+    },
+    "email": {
+      "general": "info@citycare.example",
+      "appointments": "appointments@citycare.example",
+      "laboratory": "lab@citycare.example",
+      "insurance": "insurance@citycare.example",
+      "feedback": "feedback@citycare.example"
+    },
+    "website": "https://www.citycare.example",
+    "working_hours": {
+      "hospital_and_emergency": "24 hours, all days",
+      "opd": "Monday to Saturday, 08:00-20:00",
+      "administrative_office": "Monday to Saturday, 09:00-18:00"
+    },
+    "emergency_contact": {
+      "emergency_desk": "+91-00000-20001",
+      "ambulance_request": "+91-00000-20002",
+      "note": "These numbers are fictional and will not connect. In a real emergency, contact your local emergency services or go to the nearest hospital."
+    },
+    "languages_supported": [
+      "Kannada",
+      "English",
+      "Hindi",
+      "Telugu",
+      "Tamil"
+    ],
+    "time_zone": "Asia/Kolkata"
+  },
+  "departments": [
+    {
+      "department_id": "DEP-GM",
+      "name": "General Medicine",
+      "description": "Consultation for general adult health concerns and routine check-ups.",
+      "services": [
+        "General adult consultation",
+        "Routine health check-ups",
+        "Follow-up visits",
+        "Referral to specialist departments"
+      ],
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "department_id": "DEP-CAR",
+      "name": "Cardiology",
+      "description": "Outpatient and inpatient services related to the heart and blood vessels.",
+      "services": [
+        "Cardiac consultation",
+        "ECG",
+        "Echocardiography",
+        "Treadmill test"
+      ],
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "department_id": "DEP-ORT",
+      "name": "Orthopaedics",
+      "description": "Services for bones, joints, muscles and ligaments.",
+      "services": [
+        "Orthopaedic consultation",
+        "Plaster and cast care",
+        "Joint care clinic",
+        "Physiotherapy referral"
+      ],
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "department_id": "DEP-PED",
+      "name": "Paediatrics",
+      "description": "Health services for infants, children and adolescents.",
+      "services": [
+        "Child consultation",
+        "Growth monitoring",
+        "Vaccination counselling",
+        "Newborn follow-up"
+      ],
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "department_id": "DEP-OBG",
+      "name": "Obstetrics and Gynaecology",
+      "description": "Women's health and pregnancy-related care.",
+      "services": [
+        "Antenatal consultation",
+        "Gynaecology consultation",
+        "Postnatal follow-up",
+        "Ultrasound referral"
+      ],
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "department_id": "DEP-DER",
+      "name": "Dermatology",
+      "description": "Services for skin, hair and nail concerns.",
+      "services": [
+        "Skin consultation",
+        "Hair and scalp clinic",
+        "Minor dermatology procedures"
+      ],
+      "available_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ]
+    },
+    {
+      "department_id": "DEP-ENT",
+      "name": "ENT",
+      "description": "Services for ear, nose and throat concerns.",
+      "services": [
+        "ENT consultation",
+        "Hearing assessment",
+        "Nasal endoscopy"
+      ],
+      "available_days": [
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ]
+    },
+    {
+      "department_id": "DEP-NEU",
+      "name": "Neurology",
+      "description": "Services for the brain, spine and nervous system.",
+      "services": [
+        "Neurology consultation",
+        "EEG",
+        "Nerve conduction study"
+      ],
+      "available_days": [
+        "Monday",
+        "Thursday",
+        "Saturday"
+      ]
+    }
+  ],
+  "doctors": [
+    {
+      "doctor_id": "DOC-001",
+      "name": "Dr. Manjunath Hebbalkar",
+      "specialization": "General Physician",
+      "department_id": "DEP-GM",
+      "department_name": "General Medicine",
+      "qualification": "MBBS, MD (General Medicine)",
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "consultation_timings": {
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "consultation_fee": {
+        "amount": 500,
+        "currency": "INR"
+      },
+      "description": "Dr. Manjunath Hebbalkar is a General Physician in General Medicine, available on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday from 09:00 to 13:00. The consultation fee is INR 500."
+    },
+    {
+      "doctor_id": "DOC-002",
+      "name": "Dr. Shwetha Kadrimane",
+      "specialization": "General Physician",
+      "department_id": "DEP-GM",
+      "department_name": "General Medicine",
+      "qualification": "MBBS, DNB (Family Medicine)",
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "consultation_timings": {
+        "start": "15:00",
+        "end": "19:00"
+      },
+      "consultation_fee": {
+        "amount": 450,
+        "currency": "INR"
+      },
+      "description": "Dr. Shwetha Kadrimane is a General Physician in General Medicine, available on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday from 15:00 to 19:00. The consultation fee is INR 450."
+    },
+    {
+      "doctor_id": "DOC-003",
+      "name": "Dr. Raghavendra Bilagi",
+      "specialization": "Cardiologist",
+      "department_id": "DEP-CAR",
+      "department_name": "Cardiology",
+      "qualification": "MBBS, MD, DM (Cardiology)",
+      "available_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "consultation_timings": {
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "consultation_fee": {
+        "amount": 900,
+        "currency": "INR"
+      },
+      "description": "Dr. Raghavendra Bilagi is a Cardiologist in Cardiology, available on Monday, Wednesday, Friday from 10:00 to 14:00. The consultation fee is INR 900."
+    },
+    {
+      "doctor_id": "DOC-004",
+      "name": "Dr. Lakshmi Aradhya",
+      "specialization": "Cardiologist",
+      "department_id": "DEP-CAR",
+      "department_name": "Cardiology",
+      "qualification": "MBBS, MD, DM (Cardiology)",
+      "available_days": [
+        "Tuesday",
+        "Saturday"
+      ],
+      "consultation_timings": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "consultation_fee": {
+        "amount": 850,
+        "currency": "INR"
+      },
+      "description": "Dr. Lakshmi Aradhya is a Cardiologist in Cardiology, available on Tuesday, Saturday from 16:00 to 19:00. The consultation fee is INR 850."
+    },
+    {
+      "doctor_id": "DOC-005",
+      "name": "Dr. Chethan Devanur",
+      "specialization": "Orthopaedic Surgeon",
+      "department_id": "DEP-ORT",
+      "department_name": "Orthopaedics",
+      "qualification": "MBBS, MS (Orthopaedics)",
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "consultation_timings": {
+        "start": "11:00",
+        "end": "15:00"
+      },
+      "consultation_fee": {
+        "amount": 700,
+        "currency": "INR"
+      },
+      "description": "Dr. Chethan Devanur is a Orthopaedic Surgeon in Orthopaedics, available on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday from 11:00 to 15:00. The consultation fee is INR 700."
+    },
+    {
+      "doctor_id": "DOC-006",
+      "name": "Dr. Kavya Somanahalli",
+      "specialization": "Paediatrician",
+      "department_id": "DEP-PED",
+      "department_name": "Paediatrics",
+      "qualification": "MBBS, MD (Paediatrics)",
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "consultation_timings": {
+        "start": "09:30",
+        "end": "13:30"
+      },
+      "consultation_fee": {
+        "amount": 600,
+        "currency": "INR"
+      },
+      "description": "Dr. Kavya Somanahalli is a Paediatrician in Paediatrics, available on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday from 09:30 to 13:30. The consultation fee is INR 600."
+    },
+    {
+      "doctor_id": "DOC-007",
+      "name": "Dr. Farah Khanum Nizami",
+      "specialization": "Obstetrician and Gynaecologist",
+      "department_id": "DEP-OBG",
+      "department_name": "Obstetrics and Gynaecology",
+      "qualification": "MBBS, MS (Obstetrics and Gynaecology)",
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "consultation_timings": {
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "consultation_fee": {
+        "amount": 700,
+        "currency": "INR"
+      },
+      "description": "Dr. Farah Khanum Nizami is a Obstetrician and Gynaecologist in Obstetrics and Gynaecology, available on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday from 10:00 to 14:00. The consultation fee is INR 700."
+    },
+    {
+      "doctor_id": "DOC-008",
+      "name": "Dr. Darshan Malnad",
+      "specialization": "Dermatologist",
+      "department_id": "DEP-DER",
+      "department_name": "Dermatology",
+      "qualification": "MBBS, MD (Dermatology)",
+      "available_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "consultation_timings": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "consultation_fee": {
+        "amount": 650,
+        "currency": "INR"
+      },
+      "description": "Dr. Darshan Malnad is a Dermatologist in Dermatology, available on Monday, Wednesday, Friday from 16:00 to 19:00. The consultation fee is INR 650."
+    },
+    {
+      "doctor_id": "DOC-009",
+      "name": "Dr. Ananya Rudraswamy",
+      "specialization": "ENT Surgeon",
+      "department_id": "DEP-ENT",
+      "department_name": "ENT",
+      "qualification": "MBBS, MS (ENT)",
+      "available_days": [
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "consultation_timings": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "consultation_fee": {
+        "amount": 600,
+        "currency": "INR"
+      },
+      "description": "Dr. Ananya Rudraswamy is a ENT Surgeon in ENT, available on Tuesday, Thursday, Saturday from 09:00 to 12:00. The consultation fee is INR 600."
+    },
+    {
+      "doctor_id": "DOC-010",
+      "name": "Dr. Imran Pasha Qasvi",
+      "specialization": "Neurologist",
+      "department_id": "DEP-NEU",
+      "department_name": "Neurology",
+      "qualification": "MBBS, MD, DM (Neurology)",
+      "available_days": [
+        "Monday",
+        "Thursday",
+        "Saturday"
+      ],
+      "consultation_timings": {
+        "start": "14:00",
+        "end": "17:00"
+      },
+      "consultation_fee": {
+        "amount": 1000,
+        "currency": "INR"
+      },
+      "description": "Dr. Imran Pasha Qasvi is a Neurologist in Neurology, available on Monday, Thursday, Saturday from 14:00 to 17:00. The consultation fee is INR 1000."
+    }
+  ],
+  "opd_information": {
+    "working_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "opd_timings": {
+      "start": "08:00",
+      "end": "20:00"
+    },
+    "registration_timings": {
+      "start": "07:30",
+      "end": "18:30"
+    },
+    "consultation_procedure": [
+      "Book an appointment by phone, website or at reception, or walk in during registration hours.",
+      "Complete registration and collect your UHID (hospital registration number).",
+      "Pay the consultation fee at the billing counter.",
+      "Report to the department waiting area 15 minutes before your appointment.",
+      "Meet the doctor when your token number is called.",
+      "Visit the laboratory, radiology or pharmacy if advised.",
+      "Ask the front desk about follow-up booking."
+    ],
+    "walk_in_policy": "Walk-in patients are accepted subject to token availability. Booked appointments are given priority.",
+    "follow_up_policy": "One follow-up with the same doctor within 7 days of a paid consultation is free.",
+    "holiday_information": {
+      "weekly_holiday": "Sunday (OPD closed)",
+      "public_holidays": [
+        "26 January",
+        "1 May",
+        "15 August",
+        "2 October",
+        "1 November",
+        "25 December"
+      ],
+      "note": "OPD is closed on listed holidays. Emergency, ICU and the in-house pharmacy stay open 24 hours."
+    }
+  },
+  "laboratory_information": {
+    "location": "Ground Floor, Block B",
+    "timings": {
+      "monday_to_saturday": {
+        "start": "07:00",
+        "end": "20:00"
+      },
+      "sunday_and_public_holidays": {
+        "start": "07:00",
+        "end": "12:00"
+      },
+      "fasting_sample_collection": {
+        "start": "07:00",
+        "end": "10:30"
+      },
+      "urgent_tests_for_admitted_and_emergency_patients": "24 hours"
+    },
+    "sample_collection": {
+      "process": [
+        "Show your doctor's request or choose a test at the laboratory counter.",
+        "Register using your UHID.",
+        "Pay at the billing counter.",
+        "Confirm your preparation, including fasting, with staff.",
+        "Give the sample and collect your receipt."
+      ],
+      "home_collection": {
+        "available": true,
+        "service_area": "Within about 8 km of the hospital in Bengaluru",
+        "hours": {
+          "start": "07:00",
+          "end": "11:00"
+        },
+        "charge": {
+          "amount": 150,
+          "currency": "INR"
+        },
+        "booking_number": "+91-00000-10003"
+      }
+    },
+    "report_collection": {
+      "methods": [
+        "Laboratory counter",
+        "Secure patient portal",
+        "Email on request"
+      ],
+      "requirements": "Bring the receipt or UHID. A representative needs written authorisation and ID.",
+      "timeline_note": "Timelines are estimates counted from sample collection and may be longer for repeat or confirmatory testing."
+    },
+    "available_tests": [
+      {
+        "test_id": "LAB-001",
+        "name": "Complete Blood Count (CBC)",
+        "category": "Haematology",
+        "sample_type": "Blood",
+        "description": "Measures red cells, white cells, haemoglobin and platelets.",
+        "price": {
+          "amount": 350,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 6 hours"
+      },
+      {
+        "test_id": "LAB-002",
+        "name": "Fasting Blood Sugar (FBS)",
+        "category": "Biochemistry",
+        "sample_type": "Blood",
+        "description": "Measures blood glucose after an overnight fast.",
+        "price": {
+          "amount": 150,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 4 hours"
+      },
+      {
+        "test_id": "LAB-003",
+        "name": "Post-Prandial Blood Sugar (PPBS)",
+        "category": "Biochemistry",
+        "sample_type": "Blood",
+        "description": "Measures blood glucose after a meal.",
+        "price": {
+          "amount": 150,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 4 hours"
+      },
+      {
+        "test_id": "LAB-004",
+        "name": "HbA1c",
+        "category": "Biochemistry",
+        "sample_type": "Blood",
+        "description": "Reflects average blood glucose over the past two to three months.",
+        "price": {
+          "amount": 500,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 8 hours"
+      },
+      {
+        "test_id": "LAB-005",
+        "name": "Lipid Profile",
+        "category": "Biochemistry",
+        "sample_type": "Blood",
+        "description": "Measures cholesterol and triglycerides.",
+        "price": {
+          "amount": 700,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 8 hours"
+      },
+      {
+        "test_id": "LAB-006",
+        "name": "Liver Function Test (LFT)",
+        "category": "Biochemistry",
+        "sample_type": "Blood",
+        "description": "Measures enzymes and proteins related to the liver.",
+        "price": {
+          "amount": 800,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 8 hours"
+      },
+      {
+        "test_id": "LAB-007",
+        "name": "Kidney Function Test (KFT)",
+        "category": "Biochemistry",
+        "sample_type": "Blood",
+        "description": "Measures substances such as urea and creatinine.",
+        "price": {
+          "amount": 750,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 8 hours"
+      },
+      {
+        "test_id": "LAB-008",
+        "name": "Thyroid Profile (T3, T4, TSH)",
+        "category": "Immunology",
+        "sample_type": "Blood",
+        "description": "Measures thyroid-related hormones.",
+        "price": {
+          "amount": 650,
+          "currency": "INR"
+        },
+        "report_availability": "Next working day"
+      },
+      {
+        "test_id": "LAB-009",
+        "name": "Urine Routine Examination",
+        "category": "Clinical Pathology",
+        "sample_type": "Urine",
+        "description": "General physical, chemical and microscopic check of urine.",
+        "price": {
+          "amount": 200,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 4 hours"
+      },
+      {
+        "test_id": "LAB-010",
+        "name": "Urine Culture",
+        "category": "Microbiology",
+        "sample_type": "Urine",
+        "description": "Checks for growth of microorganisms in urine.",
+        "price": {
+          "amount": 900,
+          "currency": "INR"
+        },
+        "report_availability": "48 to 72 hours"
+      },
+      {
+        "test_id": "LAB-011",
+        "name": "Stool Routine Examination",
+        "category": "Clinical Pathology",
+        "sample_type": "Stool",
+        "description": "Physical and microscopic examination of stool.",
+        "price": {
+          "amount": 250,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 6 hours"
+      },
+      {
+        "test_id": "LAB-012",
+        "name": "Vitamin D (25-OH)",
+        "category": "Immunology",
+        "sample_type": "Blood",
+        "description": "Measures the vitamin D level.",
+        "price": {
+          "amount": 1200,
+          "currency": "INR"
+        },
+        "report_availability": "Next working day"
+      },
+      {
+        "test_id": "LAB-013",
+        "name": "Vitamin B12",
+        "category": "Immunology",
+        "sample_type": "Blood",
+        "description": "Measures the vitamin B12 level.",
+        "price": {
+          "amount": 900,
+          "currency": "INR"
+        },
+        "report_availability": "Next working day"
+      },
+      {
+        "test_id": "LAB-014",
+        "name": "Iron Studies",
+        "category": "Biochemistry",
+        "sample_type": "Blood",
+        "description": "Measures iron and related markers.",
+        "price": {
+          "amount": 950,
+          "currency": "INR"
+        },
+        "report_availability": "Next working day"
+      },
+      {
+        "test_id": "LAB-015",
+        "name": "C-Reactive Protein (CRP)",
+        "category": "Immunology",
+        "sample_type": "Blood",
+        "description": "Measures a protein that can rise with inflammation.",
+        "price": {
+          "amount": 450,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 8 hours"
+      },
+      {
+        "test_id": "LAB-016",
+        "name": "Oral Glucose Tolerance Test (OGTT)",
+        "category": "Biochemistry",
+        "sample_type": "Blood",
+        "description": "Measures glucose before and after a glucose drink.",
+        "price": {
+          "amount": 400,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 6 hours"
+      },
+      {
+        "test_id": "LAB-017",
+        "name": "Blood Group and Rh Type",
+        "category": "Haematology",
+        "sample_type": "Blood",
+        "description": "Identifies ABO blood group and Rh type.",
+        "price": {
+          "amount": 200,
+          "currency": "INR"
+        },
+        "report_availability": "Same day, within 2 hours"
+      }
+    ],
+    "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+  },
+  "medical_facilities": {
+    "pharmacy": {
+      "available": true,
+      "location": "Ground Floor, Block A",
+      "timings": "24 hours",
+      "description": "In-house pharmacy dispensing medicines against a valid prescription.",
+      "contact": "+91-00000-10005"
+    },
+    "emergency_department": {
+      "available": true,
+      "location": "Ground Floor, Emergency Block",
+      "timings": "24 hours",
+      "description": "Emergency reception and triage. Patients are seen according to urgency, not arrival order.",
+      "contact": "+91-00000-20001"
+    },
+    "ambulance": {
+      "available": true,
+      "location": "Emergency Block bay",
+      "timings": "24 hours",
+      "description": "Ambulance service, subject to availability.",
+      "contact": "+91-00000-20002",
+      "charges": "Based on distance and type of ambulance"
+    },
+    "radiology": {
+      "available": true,
+      "location": "First Floor, Block B",
+      "timings": "Monday to Saturday 08:00-20:00; emergency cases 24 hours",
+      "description": "Imaging department offering X-ray, MRI, CT and ultrasound. A doctor's request is required."
+    },
+    "x_ray": {
+      "available": true,
+      "location": "Room R-101",
+      "timings": "24 hours",
+      "description": "Digital X-ray.",
+      "report_time": "Within 4 hours",
+      "preparation": "Remove metal items. Inform staff if you are or may be pregnant."
+    },
+    "mri": {
+      "available": true,
+      "location": "Room R-104",
+      "timings": "Monday to Saturday 08:00-20:00, by appointment",
+      "description": "Magnetic resonance imaging.",
+      "report_time": "Within 24 hours",
+      "preparation": "Tell staff about pacemakers, implants, metal fragments, pregnancy or claustrophobia. Remove all metal items."
+    },
+    "ct_scan": {
+      "available": true,
+      "location": "Room R-103",
+      "timings": "24 hours",
+      "description": "Computed tomography.",
+      "report_time": "Within 12 hours",
+      "preparation": "Inform staff of pregnancy, kidney concerns or allergies. Fasting may be required for contrast scans; confirm when booking."
+    },
+    "icu": {
+      "available": true,
+      "location": "Third Floor, Block A",
+      "timings": "24 hours",
+      "description": "Intensive care unit. Admission is decided by the treating medical team.",
+      "visiting_hours": "11:00-11:30 and 17:00-17:30, one visitor at a time"
+    },
+    "parking": {
+      "available": true,
+      "location": "Basement and front open area",
+      "timings": "24 hours",
+      "description": "Parking for two-wheelers and cars. Accessible bays are near the main entrance.",
+      "charges": {
+        "two_wheeler_per_4_hours_inr": 20,
+        "car_per_4_hours_inr": 50,
+        "emergency_drop_off": "Free for 30 minutes"
+      }
+    },
+    "cafeteria": {
+      "available": true,
+      "location": "Ground Floor, Block C",
+      "timings": "07:00-22:00, all days",
+      "description": "Vegetarian and non-vegetarian food and beverages."
+    },
+    "other_services": [
+      "Wheelchair assistance at the main entrance",
+      "Drinking water on every floor",
+      "Lifts in all blocks",
+      "Help desk in the main lobby"
+    ]
+  },
+  "insurance_information": {
+    "accepted_providers": [
+      {
+        "provider_id": "INS-001",
+        "name": "Nandi Health Assurance",
+        "cashless_available": true
+      },
+      {
+        "provider_id": "INS-002",
+        "name": "Sahyadri Shield Insurance",
+        "cashless_available": true
+      },
+      {
+        "provider_id": "INS-003",
+        "name": "Kaveri CareCover",
+        "cashless_available": true
+      },
+      {
+        "provider_id": "INS-004",
+        "name": "Hampi Mutual Health",
+        "cashless_available": false
+      },
+      {
+        "provider_id": "INS-005",
+        "name": "Tunga Wellness Insurance",
+        "cashless_available": true
+      }
+    ],
+    "cashless_facility": {
+      "applies_to": "Eligible planned and emergency inpatient admissions with cashless-enabled providers",
+      "opd_covered": false,
+      "process": [
+        "Visit the insurance desk with required documents.",
+        "The desk submits a pre-authorisation request.",
+        "The insurer approves, rejects or asks for more information.",
+        "The patient pays non-covered items and deductibles."
+      ],
+      "planned_admission_notice": "Contact the desk at least 48 hours before admission.",
+      "emergency_admission_notice": "Inform the desk within 24 hours of admission.",
+      "note": "Approval is decided by the insurer and is not guaranteed. Reimbursement may be claimed directly from the insurer if cashless is unavailable."
+    },
+    "insurance_desk": {
+      "location": "Ground Floor, near main reception",
+      "timings": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "start": "09:00",
+        "end": "18:00"
+      },
+      "contact": "+91-00000-10004",
+      "holiday_note": "Closed on Sundays and public holidays; emergency admission documents can be left at reception."
+    },
+    "required_documents": [
+      "Health insurance card or policy document",
+      "Government-issued photo ID",
+      "Doctor's admission advice",
+      "Previous relevant medical reports",
+      "Completed pre-authorisation form",
+      "Employee ID for corporate policies"
+    ]
+  },
+  "hospital_faqs": [
+    {
+      "faq_id": "FAQ-001",
+      "category": "OPD",
+      "question": "What are the OPD timings?",
+      "answer": "OPD runs Monday to Saturday from 08:00 to 20:00. Individual doctors have their own consultation hours."
+    },
+    {
+      "faq_id": "FAQ-002",
+      "category": "OPD",
+      "question": "Is the OPD open on Sunday?",
+      "answer": "No. OPD is closed on Sundays. The Emergency Department is open 24 hours."
+    },
+    {
+      "faq_id": "FAQ-003",
+      "category": "OPD",
+      "question": "On which holidays is the OPD closed?",
+      "answer": "OPD is closed on 26 January, 1 May, 15 August, 2 October, 1 November (Kannada Rajyotsava) and 25 December."
+    },
+    {
+      "faq_id": "FAQ-004",
+      "category": "OPD",
+      "question": "Can I visit without an appointment?",
+      "answer": "Walk-in patients are accepted subject to token availability. Booked appointments are given priority. Registration is open from 07:30 to 18:30."
+    },
+    {
+      "faq_id": "FAQ-005",
+      "category": "OPD",
+      "question": "Is a follow-up visit free?",
+      "answer": "One follow-up with the same doctor within 7 days of a paid consultation is free."
+    },
+    {
+      "faq_id": "FAQ-006",
+      "category": "Registration",
+      "question": "What are the registration timings?",
+      "answer": "Registration is open Monday to Saturday from 07:30 to 18:30."
+    },
+    {
+      "faq_id": "FAQ-007",
+      "category": "Registration",
+      "question": "What do I need to register as a new patient?",
+      "answer": "Bring a photo ID, contact number, age and address details, and your insurance card if applicable. The new patient registration fee is INR 100."
+    },
+    {
+      "faq_id": "FAQ-008",
+      "category": "Registration",
+      "question": "How do I book an appointment?",
+      "answer": "Call +91-00000-10002, use https://www.citycare.example, or visit reception."
+    },
+    {
+      "faq_id": "FAQ-009",
+      "category": "Hospital",
+      "question": "Where is the hospital located?",
+      "answer": "12, 4th Cross, Lotus Avenue, Nandana Vihar Layout, Bengaluru, Karnataka 560000, opposite Nandana Lake Park. This is a fictional address."
+    },
+    {
+      "faq_id": "FAQ-010",
+      "category": "Hospital",
+      "question": "Which languages are supported at the front desk?",
+      "answer": "Kannada, English, Hindi, Telugu and Tamil."
+    },
+    {
+      "faq_id": "FAQ-011",
+      "category": "Departments",
+      "question": "Which departments are available?",
+      "answer": "General Medicine, Cardiology, Orthopaedics, Paediatrics, Obstetrics and Gynaecology, Dermatology, ENT, Neurology."
+    },
+    {
+      "faq_id": "FAQ-012",
+      "category": "Doctors",
+      "question": "Who is the cardiologist and when are they available?",
+      "answer": "Dr. Raghavendra Bilagi (Monday, Wednesday, Friday, 10:00-14:00, INR 900); Dr. Lakshmi Aradhya (Tuesday, Saturday, 16:00-19:00, INR 850)"
+    },
+    {
+      "faq_id": "FAQ-013",
+      "category": "Doctors",
+      "question": "Which doctors see children?",
+      "answer": "Dr. Kavya Somanahalli (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, 09:30-13:30, INR 600)"
+    },
+    {
+      "faq_id": "FAQ-014",
+      "category": "Doctors",
+      "question": "When is the dermatologist available?",
+      "answer": "Dr. Darshan Malnad (Monday, Wednesday, Friday, 16:00-19:00, INR 650)"
+    },
+    {
+      "faq_id": "FAQ-015",
+      "category": "Doctors",
+      "question": "When can I consult an ENT specialist?",
+      "answer": "Dr. Ananya Rudraswamy (Tuesday, Thursday, Saturday, 09:00-12:00, INR 600)"
+    },
+    {
+      "faq_id": "FAQ-016",
+      "category": "Doctors",
+      "question": "What is the neurologist's consultation fee and schedule?",
+      "answer": "Dr. Imran Pasha Qasvi (Monday, Thursday, Saturday, 14:00-17:00, INR 1000)"
+    },
+    {
+      "faq_id": "FAQ-017",
+      "category": "Doctors",
+      "question": "Who are the general physicians?",
+      "answer": "Dr. Manjunath Hebbalkar (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, 09:00-13:00, INR 500); Dr. Shwetha Kadrimane (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, 15:00-19:00, INR 450)"
+    },
+    {
+      "faq_id": "FAQ-018",
+      "category": "Departments",
+      "question": "Which department handles bone and joint concerns?",
+      "answer": "The Orthopaedics department: Dr. Chethan Devanur (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, 11:00-15:00, INR 700)"
+    },
+    {
+      "faq_id": "FAQ-019",
+      "category": "Departments",
+      "question": "Where can I go for pregnancy check-ups?",
+      "answer": "Obstetrics and Gynaecology: Dr. Farah Khanum Nizami (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, 10:00-14:00, INR 700)"
+    },
+    {
+      "faq_id": "FAQ-020",
+      "category": "Laboratory",
+      "question": "What are the laboratory timings?",
+      "answer": "Monday to Saturday 07:00-20:00; Sundays and public holidays 07:00-12:00. Fasting samples are collected from 07:00 to 10:30."
+    },
+    {
+      "faq_id": "FAQ-021",
+      "category": "Laboratory",
+      "question": "Is home sample collection available?",
+      "answer": "Yes, within about 8 km of the hospital, from 07:00 to 11:00 for an extra INR 150. Book on +91-00000-10003."
+    },
+    {
+      "faq_id": "FAQ-022",
+      "category": "Laboratory",
+      "question": "Do I need to fast for a lipid profile?",
+      "answer": "Sample guidance: fast for 10 to 12 hours unless your doctor requests a non-fasting test. Plain water is allowed. Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "faq_id": "FAQ-023",
+      "category": "Laboratory",
+      "question": "How do I collect my lab report?",
+      "answer": "At the laboratory counter, through the secure patient portal, or by email on request. Bring your receipt or UHID."
+    },
+    {
+      "faq_id": "FAQ-024",
+      "category": "Laboratory",
+      "question": "How long does a urine culture report take?",
+      "answer": "Usually 48 to 72 hours from sample collection."
+    },
+    {
+      "faq_id": "FAQ-025",
+      "category": "Insurance",
+      "question": "Which insurance providers are accepted?",
+      "answer": "Nandi Health Assurance, Sahyadri Shield Insurance, Kaveri CareCover, Hampi Mutual Health, Tunga Wellness Insurance. Hampi Mutual Health does not offer cashless treatment here."
+    },
+    {
+      "faq_id": "FAQ-026",
+      "category": "Insurance",
+      "question": "Is cashless treatment available for OPD visits?",
+      "answer": "No. Cashless facility applies only to eligible inpatient admissions with cashless-enabled providers."
+    },
+    {
+      "faq_id": "FAQ-027",
+      "category": "Insurance",
+      "question": "What are the insurance desk timings?",
+      "answer": "Monday to Saturday, 09:00 to 18:00. It is closed on Sundays and public holidays."
+    },
+    {
+      "faq_id": "FAQ-028",
+      "category": "Insurance",
+      "question": "Which documents are needed for cashless admission?",
+      "answer": "Health insurance card or policy document, Government-issued photo ID, Doctor's admission advice, Previous relevant medical reports, Completed pre-authorisation form, Employee ID for corporate policies."
+    },
+    {
+      "faq_id": "FAQ-029",
+      "category": "Facilities",
+      "question": "Is the pharmacy open at night?",
+      "answer": "Yes. The in-house pharmacy is open 24 hours on the Ground Floor, Block A."
+    },
+    {
+      "faq_id": "FAQ-030",
+      "category": "Facilities",
+      "question": "How can I request an ambulance?",
+      "answer": "Call the fictional ambulance desk on +91-00000-20002. It operates 24 hours, subject to availability. In a real emergency, contact your local emergency services."
+    },
+    {
+      "faq_id": "FAQ-031",
+      "category": "Facilities",
+      "question": "Is MRI available 24 hours?",
+      "answer": "No. MRI is available by appointment, Monday to Saturday from 08:00 to 20:00. CT scan and X-ray are available 24 hours."
+    },
+    {
+      "faq_id": "FAQ-032",
+      "category": "Facilities",
+      "question": "Is parking available and what does it cost?",
+      "answer": "Yes, 24 hours. Two-wheelers pay INR 20 and cars INR 50 per 4 hours. Emergency drop-off is free for 30 minutes."
+    },
+    {
+      "faq_id": "FAQ-033",
+      "category": "Facilities",
+      "question": "Where is the cafeteria?",
+      "answer": "Ground Floor, Block C. It is open 07:00 to 22:00 every day."
+    },
+    {
+      "faq_id": "FAQ-034",
+      "category": "Policies",
+      "question": "What are the ICU visiting hours?",
+      "answer": "11:00-11:30 and 17:00-17:30, one visitor at a time. Children under 12 are not allowed."
+    },
+    {
+      "faq_id": "FAQ-035",
+      "category": "Policies",
+      "question": "What are the general ward visiting hours?",
+      "answer": "11:00-13:00 and 17:00-19:00, with up to two visitors at a time."
+    },
+    {
+      "faq_id": "FAQ-036",
+      "category": "Policies",
+      "question": "How do I cancel an appointment?",
+      "answer": "Call +91-00000-10002 at least 2 hours before the appointment for a full refund. Late cancellations and no-shows are not refunded but may be rescheduled once within 7 days."
+    },
+    {
+      "faq_id": "FAQ-037",
+      "category": "Policies",
+      "question": "Which payment methods are accepted?",
+      "answer": "Cash, debit card, credit card, UPI, net banking and approved insurance cashless. Cheques are not accepted."
+    },
+    {
+      "faq_id": "FAQ-038",
+      "category": "Policies",
+      "question": "How can I get a copy of my medical records?",
+      "answer": "Submit a written request with photo ID at the Medical Records Office, First Floor, Block A. Processing takes 3 working days and costs INR 200."
+    },
+    {
+      "faq_id": "FAQ-039",
+      "category": "Policies",
+      "question": "How many attendants can stay with a patient?",
+      "answer": "One attendant with a pass is allowed per inpatient, including overnight."
+    }
+  ],
+  "laboratory_test_preparation": [
+    {
+      "test_id": "LAB-001",
+      "test_name": "Complete Blood Count (CBC)",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "No fasting is usually needed when this test is done alone."
+      ],
+      "important_precautions": [
+        "Tell staff if you feel faint during blood draws.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 6 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-002",
+      "test_name": "Fasting Blood Sugar (FBS)",
+      "fasting_requirement": {
+        "required": true,
+        "minimum_hours": 8
+      },
+      "preparation_instructions": [
+        "Fast for 8 to 10 hours. Plain water is allowed."
+      ],
+      "important_precautions": [
+        "If you have diabetes or use glucose-lowering medicine, ask your doctor how to manage fasting and medicines.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 4 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-003",
+      "test_name": "Post-Prandial Blood Sugar (PPBS)",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "Give the sample 2 hours after starting a meal, as advised by your doctor."
+      ],
+      "important_precautions": [
+        "Note the meal start time and avoid further food until the sample is collected.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 4 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-004",
+      "test_name": "HbA1c",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "No fasting is usually needed."
+      ],
+      "important_precautions": [
+        "Tell the laboratory about any recent blood transfusion.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 8 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-005",
+      "test_name": "Lipid Profile",
+      "fasting_requirement": {
+        "required": true,
+        "minimum_hours": 10
+      },
+      "preparation_instructions": [
+        "Fast for 10 to 12 hours unless your doctor requests a non-fasting test.",
+        "Plain water is allowed."
+      ],
+      "important_precautions": [
+        "Avoid alcohol for 24 hours before the test.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 8 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-006",
+      "test_name": "Liver Function Test (LFT)",
+      "fasting_requirement": {
+        "required": true,
+        "minimum_hours": 8
+      },
+      "preparation_instructions": [
+        "Fast for 8 hours if advised. Plain water is allowed."
+      ],
+      "important_precautions": [
+        "Avoid alcohol for 24 hours.",
+        "Tell the doctor about all medicines and supplements.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 8 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-007",
+      "test_name": "Kidney Function Test (KFT)",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "Fasting is usually not needed unless your doctor advises it."
+      ],
+      "important_precautions": [
+        "Avoid unusually strenuous exercise the day before.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 8 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-008",
+      "test_name": "Thyroid Profile (T3, T4, TSH)",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "Fasting is usually not needed; a morning sample may be advised."
+      ],
+      "important_precautions": [
+        "Tell your doctor about thyroid medicines or biotin supplements before the test.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Next working day",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-009",
+      "test_name": "Urine Routine Examination",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "Collect a clean mid-stream sample in the sterile container provided."
+      ],
+      "important_precautions": [
+        "Submit the sample within 1 hour.",
+        "Tell staff if you are menstruating.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 4 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-010",
+      "test_name": "Urine Culture",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "Collect a clean-catch mid-stream sample in a sterile container."
+      ],
+      "important_precautions": [
+        "Tell your doctor about recent antibiotic use.",
+        "Do not touch the inside of the container.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "48 to 72 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-011",
+      "test_name": "Stool Routine Examination",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "Collect a small fresh sample in the container provided."
+      ],
+      "important_precautions": [
+        "Avoid mixing with urine or water.",
+        "Submit within 1 hour.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 6 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-012",
+      "test_name": "Vitamin D (25-OH)",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "No fasting is usually needed."
+      ],
+      "important_precautions": [
+        "Tell your doctor about vitamin supplements.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Next working day",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-013",
+      "test_name": "Vitamin B12",
+      "fasting_requirement": {
+        "required": true,
+        "minimum_hours": 6
+      },
+      "preparation_instructions": [
+        "Fast for 6 hours if advised. Plain water is allowed."
+      ],
+      "important_precautions": [
+        "Tell your doctor about supplements or injections.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Next working day",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-014",
+      "test_name": "Iron Studies",
+      "fasting_requirement": {
+        "required": true,
+        "minimum_hours": 8
+      },
+      "preparation_instructions": [
+        "Fast for 8 hours. A morning sample is preferred."
+      ],
+      "important_precautions": [
+        "Ask your doctor whether iron supplements affect the timing of your test.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Next working day",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-015",
+      "test_name": "C-Reactive Protein (CRP)",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "No fasting is usually needed."
+      ],
+      "important_precautions": [
+        "Mention recent illness or vaccination to your doctor.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 8 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-016",
+      "test_name": "Oral Glucose Tolerance Test (OGTT)",
+      "fasting_requirement": {
+        "required": true,
+        "minimum_hours": 8
+      },
+      "preparation_instructions": [
+        "Fast for 8 to 10 hours.",
+        "Eat your usual diet in the preceding 3 days.",
+        "Stay at the laboratory for about 2 to 3 hours."
+      ],
+      "important_precautions": [
+        "Do this test only on a doctor's request.",
+        "Inform staff if you are pregnant, diabetic or feel unwell.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 6 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    },
+    {
+      "test_id": "LAB-017",
+      "test_name": "Blood Group and Rh Type",
+      "fasting_requirement": {
+        "required": false,
+        "minimum_hours": 0
+      },
+      "preparation_instructions": [
+        "No special preparation is needed."
+      ],
+      "important_precautions": [
+        "Bring a photo ID.",
+        "Do not stop or change any medicine without your doctor's advice."
+      ],
+      "report_availability": "Same day, within 2 hours",
+      "clinical_verification_required": true,
+      "notice": "Sample information only. Requires clinical verification before any real-world use. Follow the instructions of your treating doctor and the laboratory."
+    }
+  ],
+  "hospital_policies": {
+    "visitor_timings": {
+      "general_wards": [
+        "11:00-13:00",
+        "17:00-19:00"
+      ],
+      "private_rooms": [
+        "10:00-20:00"
+      ],
+      "icu": [
+        "11:00-11:30",
+        "17:00-17:30"
+      ],
+      "rules": [
+        "Maximum two visitors at a time in wards and private rooms; one in ICU.",
+        "Children under 12 are not allowed in wards or ICU.",
+        "Keep noise low and follow infection-control instructions."
+      ]
+    },
+    "patient_registration": {
+      "required": [
+        "Photo ID",
+        "Contact number",
+        "Age and address details",
+        "Insurance card if applicable"
+      ],
+      "new_patient_fee": {
+        "amount": 100,
+        "currency": "INR"
+      },
+      "uhid": "Issued once and reused on every visit.",
+      "minors": "A parent or guardian must accompany patients under 18.",
+      "emergency_note": "Emergency care is not delayed for registration or documents."
+    },
+    "appointment_cancellation": {
+      "notice_required_hours": 2,
+      "full_refund": "Cancellation at least 2 hours before the appointment",
+      "late_cancellation_or_no_show": "Consultation fee is not refunded but one reschedule within 7 days is allowed",
+      "doctor_unavailable": "Free reschedule or full refund",
+      "refund_time": "5 to 7 working days for online payments"
+    },
+    "payment_methods": {
+      "accepted": [
+        "Cash",
+        "Debit card",
+        "Credit card",
+        "UPI",
+        "Net banking",
+        "Approved insurance cashless"
+      ],
+      "not_accepted": [
+        "Cheques"
+      ]
+    },
+    "medical_records": {
+      "request_location": "Medical Records Office, First Floor, Block A",
+      "timings": "Monday to Saturday, 09:00-17:00",
+      "processing_time": "3 working days",
+      "copy_fee": {
+        "amount": 200,
+        "currency": "INR"
+      },
+      "requirements": [
+        "Written request",
+        "Patient photo ID",
+        "Written authorisation and ID for a representative"
+      ],
+      "privacy": "Records are released only to the patient or an authorised person, subject to applicable law."
+    },
+    "attendant": {
+      "allowed_per_inpatient": 1,
+      "pass_required": true,
+      "rules": [
+        "Carry the attendant pass at all times.",
+        "Only one attendant may stay overnight.",
+        "ICU attendants wait in the designated waiting area."
+      ]
+    },
+    "general_conduct": [
+      "The campus is smoke-free and alcohol-free.",
+      "Photography or recording of patients and staff requires permission."
+    ]
+  }
+}

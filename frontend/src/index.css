@@ -1,0 +1,12 @@
+@import "tailwindcss";
+:root{--bg:#f2f7ff;--card:#fff;--ink:#0b1f44;--muted:#4d6186;--line:#d5e3f8;--blue:#1d4ed8}
+.dark{--bg:#071126;--card:#0e1d3acc;--ink:#eef5ff;--muted:#a6bbdd;--line:#213a66;--blue:#22d3ee;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:Lexend,system-ui,sans-serif;font-weight:300;transition:background .3s,color .3s}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.25rem}
+.btn{display:inline-flex;gap:.5rem;align-items:center;background:#1d4ed8;color:#fff;border-radius:999px;padding:.65rem 1.2rem;font-weight:500}
+.btn:disabled{opacity:.5}
+.chip{border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;font-size:.85rem}
+.field{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:.65rem .9rem;min-width:0}
+.muted{color:var(--muted)} .grid-cards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(17rem,100%),1fr))}
+.md{overflow-x:auto} .md ul{list-style:disc;padding-left:1.2rem} .md ol{list-style:decimal;padding-left:1.2rem} .md p+p{margin-top:.5rem} .md td,.md th{border:1px solid var(--line);padding:.25rem .5rem;text-align:left}

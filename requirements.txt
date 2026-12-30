@@ -1,0 +1,7 @@
+streamlit
+groq
+python-dotenv
+mcp>=2.4,<3
+fastapi
+uvicorn
+requests
